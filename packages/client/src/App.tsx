@@ -1,7 +1,9 @@
+import ChatBot from './components/chat/ChatBot';
+
 function App() {
   return (
-    <div>
-      <h1>Hello from the client!</h1>
+    <div className="p-4 h-screen w-full">
+      <ChatBot />
     </div>
   );
 }
