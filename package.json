@@ -5,7 +5,10 @@
   "private": true,
   "devDependencies": {
     "@types/bun": "latest",
-    "concurrently": "^10.0.3"
+    "concurrently": "^10.0.3",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.0.7",
+    "prettier": "^3.8.4"
   },
   "peerDependencies": {
     "typescript": "^5"
@@ -17,6 +20,8 @@
   "scripts": {
     "dev": "bun run index.ts",
     "dev:client": "bun run --workspace=client dev",
-    "dev:server": "bun run --workspace=server dev"
+    "dev:server": "bun run --workspace=server dev",
+    "prepare": "husky",
+    "format": "prettier --write \"**/*.{js,jsx,ts,tsx,css,json,md}\""
   }
 }
