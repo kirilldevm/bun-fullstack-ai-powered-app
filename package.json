@@ -4,7 +4,8 @@
   "type": "module",
   "private": true,
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "concurrently": "^10.0.3"
   },
   "peerDependencies": {
     "typescript": "^5"
@@ -14,6 +15,7 @@
     "packages/server"
   ],
   "scripts": {
+    "dev": "bun run index.ts",
     "dev:client": "bun run --workspace=client dev",
     "dev:server": "bun run --workspace=server dev"
   }
