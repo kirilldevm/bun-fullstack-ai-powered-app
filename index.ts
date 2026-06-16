@@ -2,12 +2,14 @@ import concurrently from 'concurrently';
 
 concurrently([
   {
-    command: 'bun run --workspace=client dev',
+    command: 'bun run dev',
+    cwd: 'packages/client',
     name: 'client',
     prefixColor: 'green',
   },
   {
-    command: 'bun run --workspace=server dev',
+    command: 'bun run dev',
+    cwd: 'packages/server',
     name: 'server',
     prefixColor: 'blue',
   },
