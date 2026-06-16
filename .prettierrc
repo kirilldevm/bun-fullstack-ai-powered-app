@@ -6,7 +6,5 @@
   "semi": true,
   "arrowParens": "always",
   "bracketSpacing": true,
-  "bracketSameLine": false,
-  "arrowParens": "always",
-  "arrowParens": "always",
+  "bracketSameLine": false
 }
