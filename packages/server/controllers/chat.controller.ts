@@ -1,6 +1,6 @@
 import type { Request, Response } from 'express';
+import { chatService } from '../services/chat.service';
 import z from 'zod';
-import { chatService } from '../services/chat.service.ts';
 
 // Implementation detail
 const chatSchema = z.object({
