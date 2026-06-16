@@ -6,14 +6,17 @@
   "devDependencies": {
     "@types/bun": "latest",
     "@types/cors": "^2.8.19",
-    "@types/express": "^5.0.6"
+    "@types/express": "^5.0.6",
+    "prisma": "^7.8.0"
   },
   "peerDependencies": {
     "typescript": "^5"
   },
   "dependencies": {
     "@huggingface/inference": "^4.13.19",
+    "@prisma/client": "^7.8.0",
     "cors": "^2.8.6",
+    "dayjs": "^1.11.21",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "ollama": "^0.6.3",
@@ -21,6 +24,8 @@
     "zod": "^4.4.3"
   },
   "scripts": {
-    "dev": "bun run --watch --env-file=.env index.ts"
+    "dev": "bun run --watch --env-file=.env index.ts",
+    "db:generate": "bun --bunx prisma generate",
+    "db:migrate": "bun --bunx prisma migrate dev"
   }
 }
