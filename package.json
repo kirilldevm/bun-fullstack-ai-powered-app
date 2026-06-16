@@ -1,0 +1,20 @@
+{
+  "name": "next-bun-ai-powered-app",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "workspaces": [
+    "packages/client",
+    "packages/server"
+  ],
+  "scripts": {
+    "dev:client": "bun run --workspace=client dev",
+    "dev:server": "bun run --workspace=server dev"
+  }
+}
