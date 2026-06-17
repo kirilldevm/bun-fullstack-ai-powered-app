@@ -9,7 +9,7 @@ export default defineConfig({
   server: {
     proxy: {
       '/api': {
-        target: process.env.SERVER_URL || 'http://localhost:3000',
+        target: process.env.SERVER_URL || 'http://localhost:8000',
         changeOrigin: true,
       },
     },
